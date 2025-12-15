@@ -1,0 +1,15 @@
+<Magics><List>
+	
+	<Magic Name="FenShenZhiShu" Type="Class">
+		<DisplayName>分神之术</DisplayName>
+		<Desc>运转本命元神，强行将其分裂，以获得额外一条分神。在这个过程中会损失最大灵气上限，并快速衰老。运用分神之术的次数越多，付出的代价也越大。</Desc>
+		<Icon>res\Sprs\ui\icon_zhoutian01</Icon>
+		<Param1>5</Param1><!--施法时间-->
+		<LuaCostAge>10</LuaCostAge>
+		<LuaCostMaxLing>1000</LuaCostMaxLing>
+		<SelectMode>None</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<ClassName>Magic_FenShenZhiShu</ClassName>
+	</Magic>
+   
+</List></Magics>
